@@ -207,11 +207,13 @@
   // ---------- avatar ----------
   function loadAvatar() {
     const img = new Image();
-    img.alt = "Portrait of Long Do";
     img.onload = () => {
       const box = $("#avatar");
+      const frame = S.profile.avatarFrame || { size: "cover", position: "center" };
       box.innerHTML = "";
-      box.appendChild(img);
+      box.style.backgroundImage = `url("${S.profile.avatar}")`;
+      box.style.backgroundSize = frame.size;
+      box.style.backgroundPosition = frame.position;
       box.classList.add("has-photo");
     };
     img.src = S.profile.avatar;
