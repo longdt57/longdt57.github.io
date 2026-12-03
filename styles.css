@@ -201,6 +201,7 @@ svg { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColo
 
 /* ============ cards ============ */
 .cards { display: grid; gap: 20px; }
+.cards-2 { grid-template-columns: repeat(2, 1fr); }
 .cards-3 { grid-template-columns: repeat(3, 1fr); }
 .cards-4 { grid-template-columns: repeat(4, 1fr); }
 .card {
@@ -324,7 +325,7 @@ svg { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColo
   .tl-when { text-align: left; flex-direction: row; flex-wrap: wrap; gap: 4px 12px; padding-left: 32px; }
 }
 @media (max-width: 600px) {
-  .cards-3, .cards-4, .skills-grid { grid-template-columns: 1fr; }
+  .cards-2, .cards-3, .cards-4, .skills-grid { grid-template-columns: 1fr; }
   .stats-grid { gap: 20px 14px; }
   .chip-float { font-size: .72rem; padding: 6px 10px; }
   .chip-a { left: -14%; }
