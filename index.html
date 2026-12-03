@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Long Do — Senior Mobile Engineer | Android · iOS · KMP</title>
+  <meta name="description" content="Long Do (Logan) — Senior Mobile Engineer with 9+ years of Android experience, plus iOS and Kotlin Multiplatform. Scalable architecture, CI/CD and apps used by millions." />
+  <meta property="og:title" content="Long Do — Senior Mobile Engineer" />
+  <meta property="og:description" content="Android · iOS · Kotlin Multiplatform. 9+ years building apps used by millions." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0f6b46" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Long Do — home">
+        <span class="brand-mark" aria-hidden="true">LD</span>
+        <span class="brand-name">Long Do</span>
+      </a>
+
+      <nav class="nav" aria-label="Main">
+        <ul>
+          <li><a href="#about" data-i18n="nav.about">About</a></li>
+          <li><a href="#projects" data-i18n="nav.projects">Projects</a></li>
+          <li><a href="#experience" data-i18n="nav.experience">Experience</a></li>
+          <li><a href="#skills" data-i18n="nav.skills">Skills</a></li>
+          <li><a data-href="cvPdf" target="_blank" rel="noopener" data-i18n="nav.cv">CV</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button class="lang-toggle" type="button" id="langToggle" aria-label="Switch language to Vietnamese">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h8M8 3v2m2.5 0c-.8 3.6-3.2 6.7-6.5 8.5m2-4.5c1.2 1.8 2.8 3.2 4.6 4.1M12 21l4.5-10L21 21m-7.6-3.5h6.2" /></svg>
+          <span><b data-lang="vi">VI</b> · <b data-lang="en">EN</b></span>
+        </button>
+        <a class="btn btn-primary btn-sm" href="#contact" data-i18n="contact">Contact</a>
+        <button class="menu-toggle" type="button" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a data-href="cvPdf" target="_blank" rel="noopener" data-i18n="nav.cv">CV</a>
+      <a href="#contact" data-i18n="contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="about">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="hello reveal" data-i18n="hello">Hi, I'm Long (Logan).</p>
+          <h1 class="reveal">
+            <span data-i18n="heroTitle">Senior Mobile Engineer with 9+ years’ experience</span>
+            <span class="accent" data-i18n="heroAccent">Android · iOS · Kotlin Multiplatform</span>
+          </h1>
+          <p class="hero-sub reveal" data-i18n="heroSub"></p>
+          <div class="hero-ctas reveal">
+            <a class="btn btn-primary" href="#contact">
+              <span data-i18n="ctaPrimary">Get in touch</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6" /></svg>
+            </a>
+            <a class="btn btn-ghost" data-href="cvPdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 20h14" /></svg>
+              <span data-i18n="ctaSecondary">Download CV</span>
+            </a>
+          </div>
+          <p class="hero-location reveal">
+            <span class="dot" aria-hidden="true"></span>
+            <span data-i18n="location"></span>
+          </p>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <div class="avatar-ring">
+            <div class="avatar" id="avatar"><span>LD</span></div>
+          </div>
+          <div class="chip-float chip-a"><span class="mono">Kotlin</span></div>
+          <div class="chip-float chip-b"><span class="mono">@Composable</span></div>
+          <div class="chip-float chip-c"><span class="mono">KMP</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <section class="stats" aria-label="Highlights">
+      <div class="container stats-grid" id="stats"></div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="projectsEyebrow"></p>
+            <h2 data-i18n="projectsTitle"></h2>
+          </div>
+        </div>
+        <div class="cards cards-3" id="projectList"></div>
+      </div>
+    </section>
+
+    <!-- FOCUS -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="focusEyebrow"></p>
+            <h2 data-i18n="focusTitle"></h2>
+          </div>
+        </div>
+        <div class="cards cards-4" id="focusList"></div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="expEyebrow"></p>
+            <h2 data-i18n="expTitle"></h2>
+          </div>
+          <a class="btn btn-ghost btn-sm" data-href="cvPdf" target="_blank" rel="noopener" data-i18n="ctaSecondary">Download CV</a>
+        </div>
+        <ol class="timeline" id="timeline"></ol>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="skillsEyebrow"></p>
+            <h2 data-i18n="skillsTitle"></h2>
+          </div>
+        </div>
+        <div class="skills-grid" id="skillsList"></div>
+      </div>
+    </section>
+
+    <!-- EDUCATION / CERTS / AWARDS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="eduEyebrow"></p>
+            <h2 data-i18n="eduTitle"></h2>
+          </div>
+        </div>
+        <div class="cards cards-3" id="background"></div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section cta-wrap" id="contact">
+      <div class="container">
+        <div class="cta reveal">
+          <h2 data-i18n="ctaTitle"></h2>
+          <p data-i18n="ctaText"></p>
+          <div class="cta-actions" id="contactLinks"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Long Do · <span data-i18n="footer"></span></p>
+      <a href="#top" data-i18n="backToTop">Back to top</a>
+    </div>
+  </footer>
+
+  <noscript>
+    <p style="text-align:center;padding:2rem">This site needs JavaScript. <a href="assets/Resume-Long-Do-Android-2026.pdf">Open the CV (PDF)</a>.</p>
+  </noscript>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
