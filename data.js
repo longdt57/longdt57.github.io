@@ -31,8 +31,8 @@ window.SITE = {
       stats: [
         { value: "9+ years", label: "building native Android" },
         { value: "Millions", label: "of users on apps I shipped" },
-        { value: "4 companies", label: "Samsung · One Mount · Rakuten · SilverAI" },
-        { value: "Vietnam · Japan", label: "international teams" },
+        { value: "5 companies", label: "Samsung · One Mount · Rakuten · SilverAI · Franki" },
+        { value: "VN · JP · US", label: "international teams" },
       ],
       projectsEyebrow: "Featured projects",
       projectsTitle: "Real products, real users",
@@ -69,8 +69,8 @@ window.SITE = {
       stats: [
         { value: "9+ năm", label: "phát triển Android native" },
         { value: "Hàng triệu", label: "người dùng trên các app mình làm" },
-        { value: "4 công ty", label: "Samsung · One Mount · Rakuten · SilverAI" },
-        { value: "Việt Nam · Nhật Bản", label: "làm việc với đội ngũ quốc tế" },
+        { value: "5 công ty", label: "Samsung · One Mount · Rakuten · SilverAI · Franki" },
+        { value: "VN · JP · US", label: "làm việc với đội ngũ quốc tế" },
       ],
       projectsEyebrow: "Dự án tiêu biểu",
       projectsTitle: "Sản phẩm thật, người dùng thật",
@@ -96,6 +96,17 @@ window.SITE = {
   },
 
   projects: [
+    {
+      name: "Franki",
+      icon: "coin",
+      tags: ["Kotlin", "Jetpack Compose", "In-app purchase", "CI/CD"],
+      meta: { en: "Franki Inc · Restaurant cash back · Android", vi: "Franki Inc · Hoàn tiền nhà hàng · Android" },
+      desc: {
+        en: "Restaurant cash-back app in the US with 100K+ downloads. Own the Android architecture and Compose features, subscriptions & in-app purchases, and automated delivery.",
+        vi: "Ứng dụng hoàn tiền khi ăn nhà hàng tại Mỹ với hơn 100K lượt tải. Phụ trách kiến trúc Android, tính năng Compose, subscription & in-app purchase và tự động hoá phát hành.",
+      },
+      links: [{ label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.frankiapp" }],
+    },
     {
       name: "SnapEdit",
       icon: "wand",
@@ -172,9 +183,46 @@ window.SITE = {
   experience: [
     {
       role: "Senior Android Engineer",
-      company: "SilverAI",
+      company: "Franki Inc",
+      place: { en: "Los Angeles, US · Contractor, Remote", vi: "Los Angeles, Mỹ · Hợp đồng, Remote" },
+      period: { en: "Feb 2026 – Present", vi: "02/2026 – Hiện tại" },
+      responsibilities: {
+        en: [
+          "Designed and maintained scalable Android architecture for long-term product growth and maintainability.",
+          "Developed and maintained Android features entirely using Jetpack Compose.",
+          "Built CI/CD pipelines, reducing manual deployment effort.",
+          "Developed automation bots to optimize app workflows and app size.",
+          "Integrated subscriptions and in-app purchases.",
+          "Introduced AI-assisted workflows to improve engineering productivity and development speed.",
+        ],
+        vi: [
+          "Thiết kế và duy trì kiến trúc Android dễ mở rộng, phục vụ tăng trưởng và bảo trì sản phẩm lâu dài.",
+          "Phát triển và duy trì các tính năng Android hoàn toàn bằng Jetpack Compose.",
+          "Xây dựng pipeline CI/CD, giảm thao tác triển khai thủ công.",
+          "Phát triển bot tự động hoá quy trình và tối ưu dung lượng ứng dụng.",
+          "Tích hợp subscription và in-app purchase.",
+          "Đưa quy trình có hỗ trợ AI vào để tăng năng suất và tốc độ phát triển.",
+        ],
+      },
+      achievements: {
+        en: [
+          "Established reusable Android architecture templates that accelerated project onboarding and improved consistency.",
+          "Reduced engineering overhead through CI/CD automation and internal tooling.",
+          "Improved release quality and reliability through standardized mobile delivery pipelines.",
+        ],
+        vi: [
+          "Xây dựng template kiến trúc Android tái sử dụng, giúp khởi tạo dự án nhanh hơn và đồng nhất hơn.",
+          "Giảm chi phí vận hành kỹ thuật nhờ tự động hoá CI/CD và công cụ nội bộ.",
+          "Nâng cao chất lượng và độ ổn định khi phát hành nhờ chuẩn hoá pipeline phát hành mobile.",
+        ],
+      },
+      tags: ["Jetpack Compose", "Kotlin", "CI/CD", "In-app purchase", "AI workflows"],
+    },
+    {
+      role: "Senior Android Engineer",
+      company: "SilverAI Inc",
       place: { en: "Hanoi, Vietnam · Full-time, Hybrid", vi: "Hà Nội, Việt Nam · Toàn thời gian, Hybrid" },
-      period: { en: "May 2023 – Jul 2026", vi: "05/2023 – 07/2026" },
+      period: { en: "May 2023 – Feb 2026", vi: "05/2023 – 02/2026" },
       responsibilities: {
         en: [
           "Designed and maintained scalable Android architecture for long-term product growth and maintainability.",
