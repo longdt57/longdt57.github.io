@@ -10,8 +10,10 @@ window.SITE = {
     linkedin: "https://www.linkedin.com/in/longdt57",
     github: "https://github.com/longdt57",
     cvPdf: "assets/Resume-Long-Do-Android-2026.pdf",
-    // Put your photo at assets/avatar.jpg — the initials badge shows until then.
-    avatar: "assets/avatar.jpg",
+    // Portrait photo — the initials badge shows if it fails to load.
+    avatar: "assets/avatar.webp",
+    // How the photo is framed inside the circle: zoom (background-size) and focus point.
+    avatarFrame: { size: "227%", position: "83% 88%" },
   },
 
   ui: {
@@ -105,8 +107,7 @@ window.SITE = {
       },
       links: [
         { label: "Google Play", url: "https://play.google.com/store/apps/details?id=snapedit.app.remove" },
-        // TODO: paste the SnapEdit App Store URL here to show the button.
-        { label: "App Store", url: "" },
+        { label: "App Store", url: "https://apps.apple.com/us/app/snapedit-photo-editor-ai/id1611282499" },
       ],
     },
     {

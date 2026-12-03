@@ -173,7 +173,7 @@ svg { width: 1.15em; height: 1.15em; flex: none; fill: none; stroke: currentColo
   border: 6px solid var(--bg);
 }
 .avatar span { font-size: clamp(4rem, 10vw, 6rem); font-weight: 800; color: var(--accent); letter-spacing: -0.04em; }
-.avatar img { width: 100%; height: 100%; object-fit: cover; }
+.avatar.has-photo { background-repeat: no-repeat; }
 
 .chip-float {
   position: absolute; padding: 8px 14px; border-radius: 12px;
