@@ -9,7 +9,6 @@ window.SITE = {
     email: "longdt57@gmail.com",
     linkedin: "https://www.linkedin.com/in/longdt57",
     github: "https://github.com/longdt57",
-    cvPdf: "assets/Resume-Long-Do-Android-2026.pdf",
     // Portrait photo — the initials badge shows if it fails to load.
     avatar: "assets/avatar.webp",
     // How the photo is framed inside the circle: zoom (background-size) and focus point.
@@ -26,7 +25,6 @@ window.SITE = {
       heroAccent: "Android · iOS · Kotlin Multiplatform",
       heroSub: "I design scalable mobile architectures, automate delivery pipelines, and ship apps used by millions of people.",
       ctaPrimary: "Get in touch",
-      ctaSecondary: "Download CV",
       location: "Hanoi, Vietnam — open to new opportunities",
       stats: [
         { value: "9+ years", label: "building native Android" },
@@ -64,7 +62,6 @@ window.SITE = {
       heroAccent: "Android · iOS · Kotlin Multiplatform",
       heroSub: "Mình thiết kế kiến trúc mobile dễ mở rộng, tự động hoá quy trình phát hành và xây dựng những ứng dụng phục vụ hàng triệu người dùng.",
       ctaPrimary: "Liên hệ với mình",
-      ctaSecondary: "Tải CV",
       location: "Hà Nội, Việt Nam — sẵn sàng cho cơ hội mới",
       stats: [
         { value: "9+ năm", label: "phát triển Android native" },

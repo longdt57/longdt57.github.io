@@ -50,7 +50,6 @@
       const v = get(el.dataset.i18n);
       if (typeof v === "string") el.textContent = v;
     });
-    $$("[data-href]").forEach((el) => (el.href = S.profile[el.dataset.href]));
     $$("#langToggle [data-lang]").forEach((b) => b.classList.toggle("on", b.dataset.lang === lang));
     $("#langToggle").setAttribute("aria-label", get("langLabel"));
   }
