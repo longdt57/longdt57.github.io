@@ -21,16 +21,16 @@ window.SITE = {
       contact: "Contact",
       langLabel: "Switch language to Vietnamese",
       hello: "Hi, I'm Long (Logan).",
-      heroTitle: "Senior Mobile Engineer with 9+ years’ experience",
+      heroTitle: "Senior Mobile Engineer with 10 years’ experience",
       heroAccent: "Android · iOS · Kotlin Multiplatform",
       heroSub: "I design scalable mobile architectures, automate delivery pipelines, and ship apps used by millions of people.",
       ctaPrimary: "Get in touch",
       location: "Hanoi, Vietnam — open to new opportunities",
       stats: [
-        { value: "9+ years", label: "building native Android" },
+        { value: "10 years", label: "building native Android" },
         { value: "Millions", label: "of users on apps I shipped" },
-        { value: "5 companies", label: "Samsung · One Mount · Rakuten · SilverAI · Franki" },
-        { value: "VN · JP · US", label: "international teams" },
+        { value: "4 companies", label: "Samsung · One Mount · Rakuten · SilverAI" },
+        { value: "VN · JP", label: "international teams" },
       ],
       projectsEyebrow: "Featured projects",
       projectsTitle: "Real products, real users",
@@ -58,23 +58,23 @@ window.SITE = {
       contact: "Liên hệ",
       langLabel: "Chuyển sang tiếng Anh",
       hello: "Xin chào, mình là Long (Logan).",
-      heroTitle: "Senior Mobile Engineer với hơn 9 năm kinh nghiệm",
+      heroTitle: "Senior Mobile Engineer với 10 năm kinh nghiệm",
       heroAccent: "Android · iOS · Kotlin Multiplatform",
       heroSub: "Mình thiết kế kiến trúc mobile dễ mở rộng, tự động hoá quy trình phát hành và xây dựng những ứng dụng phục vụ hàng triệu người dùng.",
       ctaPrimary: "Liên hệ với mình",
       location: "Hà Nội, Việt Nam — sẵn sàng cho cơ hội mới",
       stats: [
-        { value: "9+ năm", label: "phát triển Android native" },
+        { value: "10 năm", label: "phát triển Android native" },
         { value: "Hàng triệu", label: "người dùng trên các app mình làm" },
-        { value: "5 công ty", label: "Samsung · One Mount · Rakuten · SilverAI · Franki" },
-        { value: "VN · JP · US", label: "làm việc với đội ngũ quốc tế" },
+        { value: "4 công ty", label: "Samsung · One Mount · Rakuten · SilverAI" },
+        { value: "VN · JP", label: "làm việc với đội ngũ quốc tế" },
       ],
       projectsEyebrow: "Dự án tiêu biểu",
       projectsTitle: "Sản phẩm thật, người dùng thật",
       focusEyebrow: "Mình làm gì",
       focusTitle: "Thế mạnh của mình",
       expEyebrow: "Kinh nghiệm",
-      expTitle: "Hơn một thập kỷ làm mobile",
+      expTitle: "Một thập kỷ làm mobile",
       responsibilities: "Công việc",
       achievements: "Thành tựu",
       skillsEyebrow: "Kỹ năng",
@@ -94,17 +94,6 @@ window.SITE = {
 
   projects: [
     {
-      name: "Franki",
-      icon: "coin",
-      tags: ["Kotlin", "Jetpack Compose", "In-app purchase", "CI/CD"],
-      meta: { en: "Franki Inc · Restaurant cash back · Android", vi: "Franki Inc · Hoàn tiền nhà hàng · Android" },
-      desc: {
-        en: "Restaurant cash-back app in the US with 100K+ downloads. Own the Android architecture and Compose features, subscriptions & in-app purchases, and automated delivery.",
-        vi: "Ứng dụng hoàn tiền khi ăn nhà hàng tại Mỹ với hơn 100K lượt tải. Phụ trách kiến trúc Android, tính năng Compose, subscription & in-app purchase và tự động hoá phát hành.",
-      },
-      links: [{ label: "Google Play", url: "https://play.google.com/store/apps/details?id=com.frankiapp" }],
-    },
-    {
       name: "SnapEdit",
       icon: "wand",
       tags: ["Kotlin", "Jetpack Compose", "KMP", "Swift", "AI", "In-app purchase"],
@@ -115,7 +104,7 @@ window.SITE = {
       },
       links: [
         { label: "Google Play", url: "https://play.google.com/store/apps/details?id=snapedit.app.remove" },
-        { label: "App Store", url: "https://apps.apple.com/us/app/snapedit-photo-editor-ai/id1611282499" },
+        { label: "App Store", url: "https://apps.apple.com/us/app/snapedit-remove-objects-ai/id1611282499" },
       ],
     },
     {
@@ -180,46 +169,9 @@ window.SITE = {
   experience: [
     {
       role: "Senior Android Engineer",
-      company: "Franki Inc",
-      place: { en: "Los Angeles, US · Contractor, Remote", vi: "Los Angeles, Mỹ · Hợp đồng, Remote" },
-      period: { en: "Feb 2026 – Present", vi: "02/2026 – Hiện tại" },
-      responsibilities: {
-        en: [
-          "Designed and maintained scalable Android architecture for long-term product growth and maintainability.",
-          "Developed and maintained Android features entirely using Jetpack Compose.",
-          "Built CI/CD pipelines, reducing manual deployment effort.",
-          "Developed automation bots to optimize app workflows and app size.",
-          "Integrated subscriptions and in-app purchases.",
-          "Introduced AI-assisted workflows to improve engineering productivity and development speed.",
-        ],
-        vi: [
-          "Thiết kế và duy trì kiến trúc Android dễ mở rộng, phục vụ tăng trưởng và bảo trì sản phẩm lâu dài.",
-          "Phát triển và duy trì các tính năng Android hoàn toàn bằng Jetpack Compose.",
-          "Xây dựng pipeline CI/CD, giảm thao tác triển khai thủ công.",
-          "Phát triển bot tự động hoá quy trình và tối ưu dung lượng ứng dụng.",
-          "Tích hợp subscription và in-app purchase.",
-          "Đưa quy trình có hỗ trợ AI vào để tăng năng suất và tốc độ phát triển.",
-        ],
-      },
-      achievements: {
-        en: [
-          "Established reusable Android architecture templates that accelerated project onboarding and improved consistency.",
-          "Reduced engineering overhead through CI/CD automation and internal tooling.",
-          "Improved release quality and reliability through standardized mobile delivery pipelines.",
-        ],
-        vi: [
-          "Xây dựng template kiến trúc Android tái sử dụng, giúp khởi tạo dự án nhanh hơn và đồng nhất hơn.",
-          "Giảm chi phí vận hành kỹ thuật nhờ tự động hoá CI/CD và công cụ nội bộ.",
-          "Nâng cao chất lượng và độ ổn định khi phát hành nhờ chuẩn hoá pipeline phát hành mobile.",
-        ],
-      },
-      tags: ["Jetpack Compose", "Kotlin", "CI/CD", "In-app purchase", "AI workflows"],
-    },
-    {
-      role: "Senior Android Engineer",
-      company: "SilverAI Inc",
+      company: "SilverAI",
       place: { en: "Hanoi, Vietnam · Full-time, Hybrid", vi: "Hà Nội, Việt Nam · Toàn thời gian, Hybrid" },
-      period: { en: "May 2023 – Feb 2026", vi: "05/2023 – 02/2026" },
+      period: { en: "May 2023 – Sep 2026", vi: "05/2023 – 09/2026" },
       responsibilities: {
         en: [
           "Designed and maintained scalable Android architecture for long-term product growth and maintainability.",
@@ -230,7 +182,7 @@ window.SITE = {
           "Built Slack slash commands to automate repetitive manual operations and internal workflows.",
           "Integrated subscriptions and in-app purchases.",
           "Introduced AI-assisted workflows to improve engineering productivity and development speed.",
-          "Introduced Kotlin Multiplatform (KMP) to share business logic between Android and iOS.",
+          "Introduced Kotlin Multiplatform (KMP) to share business logic between Android and iOS, reducing duplicated code and improving development velocity.",
         ],
         vi: [
           "Thiết kế và duy trì kiến trúc Android dễ mở rộng, phục vụ tăng trưởng và bảo trì sản phẩm lâu dài.",
@@ -241,7 +193,7 @@ window.SITE = {
           "Xây dựng Slack slash command để tự động hoá các thao tác thủ công lặp lại và quy trình nội bộ.",
           "Tích hợp subscription và in-app purchase.",
           "Đưa quy trình có hỗ trợ AI vào để tăng năng suất và tốc độ phát triển.",
-          "Đưa Kotlin Multiplatform (KMP) vào để chia sẻ business logic giữa Android và iOS.",
+          "Đưa Kotlin Multiplatform (KMP) vào để chia sẻ business logic giữa Android và iOS, giảm code trùng lặp và tăng tốc độ phát triển.",
         ],
       },
       achievements: {
@@ -262,7 +214,7 @@ window.SITE = {
       role: "Application Engineer",
       company: "Rakuten Pay",
       place: { en: "Tokyo, Japan · Contractor, Hybrid", vi: "Tokyo, Nhật Bản · Hợp đồng, Hybrid" },
-      period: { en: "Jul 2022 – May 2023", vi: "07/2022 – 05/2023" },
+      period: { en: "Jul 2022 – Apr 2023", vi: "07/2022 – 04/2023" },
       responsibilities: {
         en: [
           "Developed Android features for a large-scale fintech application serving international users.",
@@ -317,7 +269,7 @@ window.SITE = {
     {
       role: "Android Engineer",
       company: "Samsung R&D Center Vietnam",
-      place: { en: "Hanoi, Vietnam · Internship & Full-time", vi: "Hà Nội, Việt Nam · Thực tập & Toàn thời gian" },
+      place: { en: "Hanoi, Vietnam · Internship & Full-time, On-site", vi: "Hà Nội, Việt Nam · Thực tập & Toàn thời gian, Tại văn phòng" },
       period: { en: "Jan 2016 – Feb 2019", vi: "01/2016 – 02/2019" },
       responsibilities: {
         en: [
