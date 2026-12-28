@@ -171,7 +171,7 @@ window.SITE = {
       role: "Senior Android Engineer",
       company: "SilverAI",
       place: { en: "Hanoi, Vietnam · Full-time, Hybrid", vi: "Hà Nội, Việt Nam · Toàn thời gian, Hybrid" },
-      period: { en: "May 2023 – Sep 2026", vi: "05/2023 – 09/2026" },
+      period: { en: "May 2023 – Feb 2026", vi: "05/2023 – 02/2026" },
       responsibilities: {
         en: [
           "Designed and maintained scalable Android architecture for long-term product growth and maintainability.",
